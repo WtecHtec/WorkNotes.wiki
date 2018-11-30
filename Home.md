@@ -29,4 +29,7 @@ void 函数，传参，参数类型为 int，double，string.. 等，参数不�
 请注意，UNION 内部的 SELECT 语句必须拥有相同数量的列。列也必须拥有相似的数据类型。同时，每条 SELECT 语句中的列的顺序必须相同
 
 ### mysql 别名（别名可以放在 group by ，order by 后面）
-SELECT a as  ar FROM d GROUP BY ar ORDER BY ar DESC 
+SELECT a as  ar FROM d GROUP BY ar ORDER BY ar DESC
+
+### JS 数组 
+使用数组 push 时，需要一个新的 对象，不然数组同时改变
