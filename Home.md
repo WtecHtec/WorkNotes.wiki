@@ -33,3 +33,9 @@ SELECT a as  ar FROM d GROUP BY ar ORDER BY ar DESC
 
 ### JS 数组 
 使用数组 push 时，需要一个新的 对象，不然数组同时改变
+
+### mysql order by 指导排序  FIELD（type，3,2，1）
+  FIELD
+  type ： 字段名
+  3，2,1： 指定顺序
+  FIELD 紧贴 order by
