@@ -39,3 +39,5 @@ SELECT a as  ar FROM d GROUP BY ar ORDER BY ar DESC
   type ： 字段名
   3，2,1： 指定顺序
   FIELD 紧贴 order by
+### 百度文字识别
+BASE64 在线转码时去掉了data:image/png;base64 微信小程序
