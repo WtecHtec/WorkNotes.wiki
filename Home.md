@@ -41,3 +41,7 @@ SELECT a as  ar FROM d GROUP BY ar ORDER BY ar DESC
   FIELD 紧贴 order by
 ### 百度文字识别
 BASE64 在线转码时去掉了data:image/png;base64 微信小程序
+### css加载会阻塞DOM树的解析渲染吗？
+css加载不会阻塞DOM树的解析
+css加载会阻塞DOM树的渲染
+css加载会阻塞后面js语句的执行
