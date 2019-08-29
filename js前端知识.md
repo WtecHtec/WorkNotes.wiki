@@ -104,3 +104,18 @@ target： 目标数据
 all： 数据数组
 parentId： 父级id
 arr： 返回索引数组
+
+
+# ref 与 $ref
+
+  ref 在 Vue 中是用来给元素或是子组件注册引用信息到父组件或是 Vue 实例上，注册后的引用信息都会呈现在父组件/Vue 实例的 $.refs 上
+  
+  如: 
+
+    <el-input ref='input' />
+
+  过 $.refs 获取到引用的 DOM 对象或是子组件信息及方法
+
+  如:
+
+    let  elinput =  this.$refs.input.value
