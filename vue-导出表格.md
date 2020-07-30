@@ -26,7 +26,14 @@ export2Excel() {
 
 　　　　　　　　const data = this.formatJson(filterVal, list);
 
-　　　　　　　　export_json_to_excel(tHeader, data, '列表excel'); //对应下载文件的名字
+　　　　　　　　export_json_to_excel(
+
+                       {
+                        header: tHeader,
+                        data: data,
+                        filename: 列表excel,
+                        sheetName: 列表excel
+                    } ); //对应下载文件的名字
 
 　　　　　　})
 
